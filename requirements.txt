@@ -1,0 +1,10 @@
+fastapi>=0.110
+uvicorn[standard]>=0.29
+httpx>=0.27
+openpyxl>=3.1
+pydantic>=2.6
+pydantic-settings>=2.2
+python-dotenv>=1.0
+# Opcional: solo si quieres interpretar el mensaje con un LLM (ANTHROPIC_API_KEY).
+# langchain-core viene como dependencia de langchain-anthropic.
+langchain-anthropic>=0.2
